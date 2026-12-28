@@ -10,6 +10,15 @@ app = Flask(__name__)
 def home():
     return render_template("index.html")
 
+@app.route("/index")
+def index():
+    return render_template("index.html")
+@app.route("/job")
+def job():
+    return render_template("job.html")
+@app.route("/ana")
+def ana():
+    return render_template("ana.html")
 
 
 
